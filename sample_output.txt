@@ -1,0 +1,14 @@
+=== Short example ===
+Text   : hello
+Pattern: ll
+Matches at indices: [2]
+
+=== Medium example ===
+Text   : the quick brown fox jumps over the lazy dog
+Pattern: over
+Matches at indices: [26]
+
+=== Long example ===
+Text   : abcxabcdabxabcdabcdabcyabcdabcyabababcdabcy
+Pattern: abcdabcy
+Matches at indices: [15, 23, 35]

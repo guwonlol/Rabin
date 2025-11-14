@@ -1,0 +1,11 @@
+Short example:
+text = "hello"
+pattern = "ll"
+
+Medium example:
+text = "the quick brown fox jumps over the lazy dog"
+pattern = "over"
+
+Long example:
+text = "abcxabcdabxabcdabcdabcyabcdabcyabababcdabcy"
+pattern = "abcdabcy"
